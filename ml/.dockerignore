@@ -1,0 +1,9 @@
+myenv
+venv
+.venv
+__pycache__
+*.py[cod]
+.env*
+.git
+*.pth
+!cnn_lstm_model_weights.pth

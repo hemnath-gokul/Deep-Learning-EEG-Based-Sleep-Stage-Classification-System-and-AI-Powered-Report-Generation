@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+torch
+numpy
+scipy
+PyWavelets
+scikit-learn
+google-generativeai
+pydantic
+python-dotenv
+python-multipart
